@@ -1,0 +1,94 @@
+<?xml version="1.0"?>
+<Document xmlns="http://www.evolus.vn/Namespace/Pencil"><Properties/><Pages><Page><Properties><Property name="name">Untitled Page</Property><Property name="id">1784820290054_306</Property><Property name="width">1027</Property><Property name="height">655</Property><Property name="dimBackground"/><Property name="transparentBackground"/><Property name="backgroundColor">#ffffff</Property></Properties><Content><g xmlns="http://www.w3.org/2000/svg" p:type="Shape" xmlns:p="http://www.evolus.vn/Namespace/Pencil" p:def="Evolus.WindowsXP.Widgets:Label" id="2679102483e14251b58ac6c1b3f6a6f9" transform="matrix(1,0,0,1,307,350)"><p:metadata><p:property name="disabled"><![CDATA[false]]></p:property><p:property name="label"><![CDATA[]]></p:property><p:property name="textColor"><![CDATA[#000000FF]]></p:property><p:property name="textFont"><![CDATA[Tahoma|normal|normal|11px|none]]></p:property></p:metadata>
+              <text y="9.0077095" x="17.999992" style="font-size: 11px; font-style: normal; font-weight: normal; text-align: left; text-anchor: start; dominant-baseline: central; fill: rgb(0, 0, 0); font-family: Tahoma; fill-opacity: 1; text-decoration: none;" xml:space="preserve" p:name="text" id="1b509ea51058491ab8071c1c95e1501d" transform="translate(-17,-3)"> </text>
+             <path style="fill: none; stroke-width: 1px; visibility: hidden;" p:name="accelIndicator" id="74e9788d3f6c4e2eb311578e936da74b"/>
+        </g></Content></Page><Page><Properties><Property name="name">rehan</Property><Property name="id">1784821153652_7063</Property><Property name="width">1027</Property><Property name="height">655</Property><Property name="dimBackground"/><Property name="transparentBackground">true</Property><Property name="backgroundColor">#FFFFFFFF</Property><Property name="background">transparent</Property></Properties><Content><g xmlns="http://www.w3.org/2000/svg" p:type="Shape" xmlns:p="http://www.evolus.vn/Namespace/Pencil" p:def="Evolus.Sketchy.GUI:textbox" p:sc="Password Field" id="e7ab328805364ccba4008a748f389eb4" transform="matrix(1,0,0,1,-376,314)"><p:metadata><p:property name="box"><![CDATA[200,25]]></p:property><p:property name="disabled"><![CDATA[false]]></p:property><p:property name="fillColor"><![CDATA[#FFFFFFFF]]></p:property><p:property name="strokeColor"><![CDATA[#000000FF]]></p:property><p:property name="strokeStyle"><![CDATA[1|]]></p:property><p:property name="textContent"><![CDATA[**********]]></p:property><p:property name="textFont"><![CDATA['Comic Sans MS'|normal|normal|12px|none]]></p:property><p:property name="textColor"><![CDATA[#000000FF]]></p:property><p:property name="textAlign"><![CDATA[0,1]]></p:property></p:metadata>
+            <g p:name="rect" id="cf7257b2ad53446abb84ecd169aac9a3" transform="translate(0.5,0.5)" style="fill: rgb(255, 255, 255); fill-opacity: 1; stroke: rgb(0, 0, 0); stroke-opacity: 1; stroke-width: 1;">
+    			<path style="stroke-linejoin: round; stroke: rgb(0, 0, 0); stroke-opacity: 1; stroke-width: 1;" p:name="line1" id="60bf6ab53675416bb13a4e8b3c456821" transform="translate(0.5,0.5)" d="M 0 0 C 67 1 133 1 200 0 C 200 8 200 17 200 25 C 133 26 67 26 0 25 C 0 17 0 8 0 0 z"/>
+    		</g>
+    		<text p:name="text" id="e1fa401ad6b146dbbb42ffe5028bffa6" style="font-family: 'Comic Sans MS'; font-size: 12px; font-weight: normal; font-style: normal; text-decoration: none; fill: rgb(0, 0, 0); fill-opacity: 1;" transform="translate(7,17)">**********</text>
+        </g><g xmlns="http://www.w3.org/2000/svg" p:type="Shape" xmlns:p="http://www.evolus.vn/Namespace/Pencil" p:def="Evolus.WindowsXP.Widgets:Table" id="112f4ba8cb564d75bd79a189d946bd1b" transform="matrix(1,0,0,1,320,102)"><p:metadata><p:property name="box"><![CDATA[300,200]]></p:property><p:property name="showGrid"><![CDATA[false]]></p:property><p:property name="headerHeight"><![CDATA[0,21]]></p:property><p:property name="gridHeight"><![CDATA[0,40]]></p:property><p:property name="fillColor"><![CDATA[#FFFFFFFF]]></p:property><p:property name="gridColor"><![CDATA[#CCCCCCFF]]></p:property><p:property name="gridStyle"><![CDATA[1|]]></p:property><p:property name="strokeColor"><![CDATA[#7F9DB9FF]]></p:property><p:property name="strokeStyle"><![CDATA[1|]]></p:property></p:metadata>
+            <defs>
+                <pattern patternUnits="userSpaceOnUse" x="0" y="0" width="10" height="19" p:name="gridLinePattern" id="cbfe0eafc12a4c32b7dac29cbfff9c14">
+                    <rect style="stroke: none; fill: rgb(255, 255, 255); fill-opacity: 1;" x="0" y="0" width="300" height="21" p:name="gridFill" id="7d8951a668f948c19da6150db2cd2ab7"/>
+                    <path style="fill: none; stroke: rgb(204, 204, 204); stroke-width: 1; stroke-opacity: 1; visibility: hidden; display: none;" d="M 0 19 L 300 19" p:name="gridLine" id="078a7f6f866e48b6a7f0ee7ac9645317"/>
+                </pattern>
+                <linearGradient x1="0" y1="0" x2="0" y2="10px" gradientUnits="userSpaceOnUse" p:name="headerGradient" id="c7a9932d75194ac7a9c4600311afab6c">
+                  <stop style="stop-color:#CBC7B8;stop-opacity:1" offset="0"/>
+                  <stop style="stop-color:#EBEADB;stop-opacity:1" offset="0.4"/>
+                  <stop style="stop-color:#EBEADB;stop-opacity:1" offset="1"/>
+                </linearGradient>
+            </defs>
+            <rect x="0" y="0" style="stroke: none; fill: url(#c7a9932d75194ac7a9c4600311afab6c);" transform="translate(0,21) scale(1,-1)" p:name="header" id="399890f1bf974e5ab64e15c1d27a35c5" width="300" height="21"/>
+            <rect x="0" y="0" style="fill: url(#cbfe0eafc12a4c32b7dac29cbfff9c14); stroke: none;" p:name="body" id="ecab6bbe6b174a9ea99738e647886231" width="300" height="179" transform="translate(0,21)"/>
+            <rect x="0" y="0" style="stroke: rgb(127, 157, 185); fill: none; stroke-opacity: 1; stroke-width: 1;" p:name="border" id="2ed198093c2b41ca80256584be7fc4a4" width="299" height="199" transform="translate(0.5,0.5)"/>
+        </g><g xmlns="http://www.w3.org/2000/svg" p:type="Shape" xmlns:p="http://www.evolus.vn/Namespace/Pencil" p:def="Evolus.Common:PlainTextV2" p:sc="Label" id="3154609eb972478789a5174cee58c6a5" transform="matrix(1,0,0,1,442,115)"><p:metadata><p:property name="disabled"><![CDATA[false]]></p:property><p:property name="width"><![CDATA[100,0]]></p:property><p:property name="fixedWidth"><![CDATA[false]]></p:property><p:property name="label"><![CDATA[list of places]]></p:property><p:property name="textColor"><![CDATA[#000000FF]]></p:property><p:property name="textFont"><![CDATA['Comic Sans MS'|normal|normal|12px|none]]></p:property><p:property name="textAlign"><![CDATA[0,0]]></p:property></p:metadata>
+            <rect x="0" y="0" style="fill: none; stroke: none; visibility: hidden; display: none;" p:name="bgRect" id="39498a4b573346e3b7d8e10da0ae1112" width="0" height="0"/>
+            <text xml:space="preserve" p:name="text" id="e1b5d2102a384c0799a1e79cd64e102c" style="fill: rgb(0, 0, 0); fill-opacity: 1; font-family: 'Comic Sans MS'; font-size: 12px; font-weight: normal; font-style: normal; text-decoration: none;"><tspan x="0" y="0">list of places</tspan></text>
+        </g><g xmlns="http://www.w3.org/2000/svg" p:type="Shape" xmlns:p="http://www.evolus.vn/Namespace/Pencil" p:def="Evolus.iOSWireframe:radio" p:sc="Selected Radio" id="a2c9a331d10148b1bc3faf37dcffeac5" transform="matrix(1,0,0,1,378,139)"><p:metadata><p:property name="selected"><![CDATA[true]]></p:property><p:property name="disabled"><![CDATA[false]]></p:property><p:property name="fillColor"><![CDATA[#FFFFFFFF]]></p:property><p:property name="strokeColor"><![CDATA[#000000FF]]></p:property><p:property name="strokeStyle"><![CDATA[1|]]></p:property><p:property name="textContent"><![CDATA[hospet]]></p:property><p:property name="textFont"><![CDATA[Helvetica|normal|normal|14px|none]]></p:property><p:property name="textColor"><![CDATA[#000000FF]]></p:property></p:metadata>
+			<defs>
+				<linearGradient x1="0%" y1="0%" x2="0%" y2="100%" p:name="linearFill" id="06874d355bb64e988f22fae2d92ff927">
+					<stop style="stop-color: rgb(25, 25, 25); stop-opacity: 1;" offset="0" p:name="stop1" id="6204bc85add044d2be3eba05402c5439"/>
+					<stop style="stop-color: rgb(79, 79, 79); stop-opacity: 1;" offset="1" p:name="stop2" id="b7cb03b4f02846c68469a4683afe8c40"/>
+				</linearGradient>
+				<linearGradient xlink:href="#06874d355bb64e988f22fae2d92ff927" xmlns:xlink="http://www.w3.org/1999/xlink" x1="0" y1="0" x2="0" y2="18" gradientUnits="userSpaceOnUse" p:name="linearBgFill" id="0f48bfd010df41fd974862d8674fdf4d"/>
+				
+				<linearGradient x1="0%" y1="0%" x2="0%" y2="100%" p:name="tickLinearFill" id="6ec18e7fc6a84355b6bc7395ca8d609a">
+					<stop style="stop-color:#fefefe;stop-opacity:1" offset="0"/>
+					<stop style="stop-color:#b0b0b0;stop-opacity:1" offset="1"/>
+				</linearGradient>
+				<linearGradient xlink:href="#6ec18e7fc6a84355b6bc7395ca8d609a" xmlns:xlink="http://www.w3.org/1999/xlink" x1="0" y1="0" x2="0" y2="18" gradientUnits="userSpaceOnUse" p:name="tickBgLinearFill" id="8e4e5a9f96ac47d086e651c7eaf4ecd6"/>
+			</defs>
+            <circle cx="8" cy="7" r="9" style="fill: url(&quot;#0f48bfd010df41fd974862d8674fdf4d&quot;) none; stroke: rgb(0, 0, 0); stroke-opacity: 1; stroke-width: 1;" p:name="rdCircle" id="207547cbe7214b818b2c524bcb73487a"/>
+			<circle cx="8" cy="7" r="4" style="fill: url(&quot;#8e4e5a9f96ac47d086e651c7eaf4ecd6&quot;) none; stroke: rgb(0, 0, 0); stroke-opacity: 1; visibility: visible;" p:name="rdTick" id="f6c0dd1b4b8b470982ccdaeecc0b62cc"/>
+            <text p:name="text" id="ad7a3dfb2a794d6aa6531465eb2ae40b" style="font-family: Helvetica; font-size: 14px; font-weight: normal; font-style: normal; text-decoration: none; fill: rgb(0, 0, 0); fill-opacity: 1;" transform="translate(-1,2)" x="22" y="12">hospet</text>
+        </g><g xmlns="http://www.w3.org/2000/svg" p:type="Shape" xmlns:p="http://www.evolus.vn/Namespace/Pencil" p:def="Evolus.iOSWireframe:radio" p:sc="Selected Radio" id="c403f1a6570d4868be23f66827ad522f" transform="matrix(1,0,0,1,378,169)"><p:metadata><p:property name="selected"><![CDATA[true]]></p:property><p:property name="disabled"><![CDATA[false]]></p:property><p:property name="fillColor"><![CDATA[#FFFFFFFF]]></p:property><p:property name="strokeColor"><![CDATA[#000000FF]]></p:property><p:property name="strokeStyle"><![CDATA[1|]]></p:property><p:property name="textContent"><![CDATA[kopaal]]></p:property><p:property name="textFont"><![CDATA[Helvetica|normal|normal|14px|none]]></p:property><p:property name="textColor"><![CDATA[#000000FF]]></p:property></p:metadata>
+			<defs>
+				<linearGradient x1="0%" y1="0%" x2="0%" y2="100%" p:name="linearFill" id="1347fc37bd6b46af810dcd5123a9e332">
+					<stop style="stop-color: rgb(25, 25, 25); stop-opacity: 1;" offset="0" p:name="stop1" id="469c0c5da5e045cba900d20aa6fcf07d"/>
+					<stop style="stop-color: rgb(79, 79, 79); stop-opacity: 1;" offset="1" p:name="stop2" id="d12c56352cfa48c58fb23b790b409431"/>
+				</linearGradient>
+				<linearGradient xlink:href="#1347fc37bd6b46af810dcd5123a9e332" xmlns:xlink="http://www.w3.org/1999/xlink" x1="0" y1="0" x2="0" y2="18" gradientUnits="userSpaceOnUse" p:name="linearBgFill" id="0cd65929cfeb499d9182e364a33c0f03"/>
+				
+				<linearGradient x1="0%" y1="0%" x2="0%" y2="100%" p:name="tickLinearFill" id="4e2b1722190c4813bea9fe43afdde1fa">
+					<stop style="stop-color:#fefefe;stop-opacity:1" offset="0"/>
+					<stop style="stop-color:#b0b0b0;stop-opacity:1" offset="1"/>
+				</linearGradient>
+				<linearGradient xlink:href="#4e2b1722190c4813bea9fe43afdde1fa" xmlns:xlink="http://www.w3.org/1999/xlink" x1="0" y1="0" x2="0" y2="18" gradientUnits="userSpaceOnUse" p:name="tickBgLinearFill" id="ab572aa794e2493bae62f75c154c0aa2"/>
+			</defs>
+            <circle cx="8" cy="7" r="9" style="fill: url(&quot;#0cd65929cfeb499d9182e364a33c0f03&quot;) none; stroke: rgb(0, 0, 0); stroke-opacity: 1; stroke-width: 1;" p:name="rdCircle" id="e62be3827d1941f9a7f383ea621f7d21"/>
+			<circle cx="8" cy="7" r="4" style="fill: url(&quot;#ab572aa794e2493bae62f75c154c0aa2&quot;) none; stroke: rgb(0, 0, 0); stroke-opacity: 1; visibility: visible;" p:name="rdTick" id="c1cff32fa83d44cc8ee77ea1aff4c00f"/>
+            <text p:name="text" id="87f23bfeb3554012b1818da26c81a6c7" style="font-family: Helvetica; font-size: 14px; font-weight: normal; font-style: normal; text-decoration: none; fill: rgb(0, 0, 0); fill-opacity: 1;" transform="translate(-1,2)" x="22" y="12">kopaal</text>
+        </g><g xmlns="http://www.w3.org/2000/svg" p:type="Shape" xmlns:p="http://www.evolus.vn/Namespace/Pencil" p:def="Evolus.iOSWireframe:radio" p:sc="Selected Radio" id="4d882fde1f1041d2a7ccbc0bdbbed234" transform="matrix(1,0,0,1,378,195)"><p:metadata><p:property name="selected"><![CDATA[true]]></p:property><p:property name="disabled"><![CDATA[false]]></p:property><p:property name="fillColor"><![CDATA[#FFFFFFFF]]></p:property><p:property name="strokeColor"><![CDATA[#000000FF]]></p:property><p:property name="strokeStyle"><![CDATA[1|]]></p:property><p:property name="textContent"><![CDATA[beanguluru]]></p:property><p:property name="textFont"><![CDATA[Helvetica|normal|normal|13px|none]]></p:property><p:property name="textColor"><![CDATA[#000000FF]]></p:property></p:metadata>
+			<defs>
+				<linearGradient x1="0%" y1="0%" x2="0%" y2="100%" p:name="linearFill" id="cd34274b17d84700a1e586370374e1d8">
+					<stop style="stop-color: rgb(25, 25, 25); stop-opacity: 1;" offset="0" p:name="stop1" id="1b86b11ca54b47a8aaea39ad45e556ec"/>
+					<stop style="stop-color: rgb(79, 79, 79); stop-opacity: 1;" offset="1" p:name="stop2" id="9ebbc575d4f24e20a95cbb1e1913af2e"/>
+				</linearGradient>
+				<linearGradient xlink:href="#cd34274b17d84700a1e586370374e1d8" xmlns:xlink="http://www.w3.org/1999/xlink" x1="0" y1="0" x2="0" y2="18" gradientUnits="userSpaceOnUse" p:name="linearBgFill" id="57766c2453314e89a8732ff46ce4b4ab"/>
+				
+				<linearGradient x1="0%" y1="0%" x2="0%" y2="100%" p:name="tickLinearFill" id="5c82dca67aff47fbb7c05168a1138b21">
+					<stop style="stop-color:#fefefe;stop-opacity:1" offset="0"/>
+					<stop style="stop-color:#b0b0b0;stop-opacity:1" offset="1"/>
+				</linearGradient>
+				<linearGradient xlink:href="#5c82dca67aff47fbb7c05168a1138b21" xmlns:xlink="http://www.w3.org/1999/xlink" x1="0" y1="0" x2="0" y2="18" gradientUnits="userSpaceOnUse" p:name="tickBgLinearFill" id="40aa1100071d402781f43fe46c49cef8"/>
+			</defs>
+            <circle cx="8" cy="7" r="9" style="fill: url(&quot;#57766c2453314e89a8732ff46ce4b4ab&quot;) none; stroke: rgb(0, 0, 0); stroke-opacity: 1; stroke-width: 1;" p:name="rdCircle" id="69b409bcd0914f9cbbb3f9082bb7c7a5"/>
+			<circle cx="8" cy="7" r="4" style="fill: url(&quot;#40aa1100071d402781f43fe46c49cef8&quot;) none; stroke: rgb(0, 0, 0); stroke-opacity: 1; visibility: visible;" p:name="rdTick" id="607e65b1d2e64220a9ea84b04af23079"/>
+            <text p:name="text" id="972c9d7ab2054351ac2bade0606660c3" style="font-family: Helvetica; font-size: 13px; font-weight: normal; font-style: normal; text-decoration: none; fill: rgb(0, 0, 0); fill-opacity: 1;" transform="translate(-1,2)" x="22" y="12">beanguluru</text>
+        </g><g xmlns="http://www.w3.org/2000/svg" p:type="Shape" xmlns:p="http://www.evolus.vn/Namespace/Pencil" p:def="Evolus.iOSWireframe:button" p:sc="Gradient Blue Button" id="c906d0ca2c2b4320a25f077cdae749b9" transform="matrix(1,0,0,1,473,246)"><p:metadata><p:property name="box"><![CDATA[60,23]]></p:property><p:property name="status"><![CDATA[halfGraBlue]]></p:property><p:property name="strokeStyle"><![CDATA[1|]]></p:property><p:property name="textContent"><![CDATA[back]]></p:property><p:property name="textFont"><![CDATA[Helvetica|bold|normal|11px|none]]></p:property><p:property name="textColor"><![CDATA[#FFFFFFFF]]></p:property><p:property name="textAlign"><![CDATA[1,1]]></p:property></p:metadata>
+			<defs>
+				<linearGradient x1="0%" y1="0%" x2="0%" y2="100%" p:name="linearFill" id="fa1b80da53c248709b14c4d5cb290a4e">
+					<stop style="stop-color: rgb(91, 138, 229); stop-opacity: 1;" offset="0" p:name="stop1" id="b55a1d0d17e6442ab57d67d5a8e15efe"/>
+					<stop style="stop-color: rgb(31, 86, 198); stop-opacity: 1;" offset="1" p:name="stop2" id="dbb0b79d21c04e688a191c982022d8c1"/>
+				</linearGradient>
+				<linearGradient xlink:href="#fa1b80da53c248709b14c4d5cb290a4e" xmlns:xlink="http://www.w3.org/1999/xlink" x1="0" y1="0" x2="0" y2="11.5" gradientUnits="userSpaceOnUse" p:name="linearBgFill" id="9a8ddcacb77b43fb8f1a6261c18963fc"/>
+				<rect width="59" height="22" rx="4" ry="4" x="0" y="0" p:name="rrRect" id="2748e186673b45f3833bcc89b17347ab" transform="translate(1,1)"/>
+				<filter height="1.2558399" y="-0.12792" width="1.06396" x="-0.03198" p:name="shadingFilter" id="de26ef041f5743a696f6b217be15f0a6">
+					<feGaussianBlur stdDeviation="1" in="SourceAlpha"/>
+				</filter>
+			</defs>
+			<use xlink:href="#2748e186673b45f3833bcc89b17347ab" xmlns:xlink="http://www.w3.org/1999/xlink" transform="translate(0, 1)" style="stroke-width: 1px; stroke: rgb(87, 87, 87); fill: rgb(87, 87, 87); fill-opacity: 1; stroke-opacity: 1; visibility: visible;" p:name="bgCopy" id="5e46a4ea942849deaf7acb9b1a501f51"/>
+			<use xlink:href="#2748e186673b45f3833bcc89b17347ab" xmlns:xlink="http://www.w3.org/1999/xlink" style="stroke-width: 1px; fill: url(&quot;#9a8ddcacb77b43fb8f1a6261c18963fc&quot;) none; stroke: rgb(15, 42, 96); stroke-opacity: 1;" p:name="bgMain" id="58b6575b43da4c969e5e52e2fc2ddbd7"/>
+			<text p:name="text" id="5acc8656cc38427ab9937dbfa9f11d65" style="font-family: Helvetica; font-size: 11px; font-weight: bold; font-style: normal; text-decoration: none; fill: rgb(255, 255, 255); fill-opacity: 1;" transform="translate(17,16)">back</text>
+		</g></Content></Page></Pages></Document>
